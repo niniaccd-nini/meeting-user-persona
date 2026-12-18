@@ -1,0 +1,11 @@
+meeting-user-persona/
+├── SKILL.md
+├── config/
+│   └── default-config.json
+├── references/
+│   ├── persona-pool.md
+│   ├── meeting-tools-context.md
+│   └── questionnaire-bank.md
+└── templates/
+    ├── single-persona-output.md
+    └── cross-persona-summary.md
